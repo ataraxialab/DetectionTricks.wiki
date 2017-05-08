@@ -1,0 +1,1 @@
+FPN主要实现了特征金字塔模型，利用深度网络多个stage的feature map作为base feature，利用bottom-up pathway, top-down pathway 和lateral connections三部分组成最终的feature进行物体检测。
